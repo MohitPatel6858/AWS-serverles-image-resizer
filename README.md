@@ -1,0 +1,1 @@
+# AWS-serverles-image-resizer
