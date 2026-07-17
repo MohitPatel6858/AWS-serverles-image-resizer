@@ -123,7 +123,7 @@ serverless-image-resizer/
 
 # 👨‍💻 Author
 
-**Nilesh Rajendra Pardeshi**
+**Mohit Manilal Patel**
 
 - B.Tech – Artificial Intelligence & Machine Learning
 - R. C. Patel Institute of Technology, Shirpur
